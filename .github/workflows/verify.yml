@@ -1,0 +1,14 @@
+name: verify
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Rules tests (48 cards, 4 suits, 12 charms, 9 crossings)
+        run: node test.mjs
+      - name: Build make.fun dossier
+        run: mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts && ls -la out out/screenshots && test -f out/dossier.json
