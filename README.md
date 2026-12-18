@@ -1,8 +1,8 @@
 # 🌙 MOONFERRY TILT — heavy cards tilt the ferry: 48 cards · 4 suits · 12 charms · 9 crossings
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounties/best-card-game-20261218-0000)
-[![make.fun rank](https://img.shields.io/badge/rank-pending-lightgrey)](https://make.fun/bounties/best-card-game-20261218-0000)
-[![make.fun reward](https://img.shields.io/badge/reward-%24100%20pool-gold)](https://make.fun/bounties/best-card-game-20261218-0000)
+[![make.fun · best-card-game-20261218-0000](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/zaww-rz/makefun-moonferry-dec18/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/zaww-rz/makefun-moonferry-dec18/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
 
 ![MOONFERRY TILT cover](screenshots/1-cover.jpg)
 
